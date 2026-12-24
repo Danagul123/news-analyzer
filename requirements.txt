@@ -5,3 +5,5 @@ joblib
 matplotlib
 google-genai
 python-dotenv
+plotly
+openpyxl
